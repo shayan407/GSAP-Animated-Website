@@ -1,0 +1,236 @@
+@font-face {
+    font-family: carpenter;
+    src: url(assets/fonts/TOMO\ Pillo\ Normal.otf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: neue-machina;
+    src: url(assets/fonts/Neue-Machina-Font-Family/NeueMachina-Light.otf);
+    font-weight: 300;
+}
+@font-face {
+    font-family: neue-machina;
+    src: url(assets/fonts/Neue-Machina-Font-Family/NeueMachina-Regular.otf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: neue-machina;
+    src: url(assets/fonts/Neue-Machina-Font-Family/NeueMachina-Ultrabold.otf);
+    font-weight: 800;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    /* COLORS */
+    --primary-color: #E53434;
+    --dark-color: #1a1a1a;
+    --bg-color: #b7b7b7;
+}
+
+body{
+    font-family: neue-machina;
+    font-weight: 400;
+    background-color: var(--bg-color);
+    color: var(--dark-color);
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+
+h1{
+    font-family: carpenter;
+    font-size: 44vw;
+    text-align: center;
+    line-height: 1;
+    font-weight: 400;
+}
+h2{
+    font-size: 20vw;
+    font-family: carpenter;
+    font-weight: 400;
+}
+h3{
+    font-size: 4vw;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: -5px;
+    line-height: 1;
+}
+
+.overlay{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    display: flex;
+    pointer-events: none;
+    /* opacity: 0; */
+}
+.overlay h3{
+    font-size: 20vw;
+    font-family: carpenter;
+    font-weight: 400;
+    position: absolute;
+    bottom: 0px;
+    right: 100px;
+    text-align: right;
+    transition: all 0.5s ease;
+}
+.overlay .bar{
+    flex: 1;
+    height: 100%;
+    background-color: var(--primary-color);
+}
+
+.hero-parent .img-div{
+    aspect-ratio: 6/4;
+    padding: 50px;
+}
+.hero-parent h1{
+    user-select: none;
+}
+.hero-parent h1 span{
+    display: inline-block;
+}
+.hero-parent img{
+    margin-top: -150px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 30px;
+    border: 5px solid var(--dark-color);
+}
+
+
+.noise {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    width: 100%;
+    height: 100%;
+    mix-blend-mode: overlay;
+}
+.noise svg{
+    width: 100%;
+    height: 100%;
+}
+
+.noise {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    width: 100%;
+    height: 100%;
+    mix-blend-mode: overlay;
+    opacity: 1;
+}
+
+.noise svg {
+    width: 100%;
+    height: 100%;
+}
+
+
+.our-story{
+    background-color: var(--primary-color);
+    padding: 150px 60px;
+    color: var(--bg-color);
+}
+.our-story h2{
+    text-align: center;
+}
+.our-story-content > h3:last-of-type{
+    text-align: right;
+}
+.our-story-content > img{
+    width: 170px;
+    height: 170px;
+    border: 6px solid var(--dark-color);
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    position: sticky;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .25);
+}
+.our-story-content{
+    position: relative;
+}
+.our-story-cards{
+    margin-top: 150px;
+}
+.our-story-cards .card{
+    width: 40%;
+}
+.our-story-cards .card img{
+    width: 100%;
+    aspect-ratio: 6/4;
+    height: 100%;
+    object-fit: cover;
+}
+.our-story-cards .card h3{
+    color: var(--dark-color);
+    margin-top: 20px;
+}
+.our-story-cards .card sup{
+    font-size: 1.5vw;
+    font-weight: 300;
+}
+.our-story-cards .card p{
+    margin-top: 10px;
+    color: var(--dark-color);
+}
+.our-story-cards .card:nth-child(even){
+    margin-left: auto;
+}
+.our-story-cards .card:nth-child(even),
+.our-story-cards .card:nth-child(odd){
+    margin-top: -250px;
+}
+.our-story-cards .card:first-of-type{
+    margin-top: 0px;
+}
+
+.image-text-section{
+    background-image: url(assets/media/youth-group-with-pop-inspired-background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    padding-block: 400px 50px;
+    padding-inline: 50px;
+}
+.image-text-section::after{
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    background-color: #e534346b;
+    backdrop-filter: blur(8px);
+}
+.image-text-section h3{
+    font-size: 8vw;
+    position: relative;
+    z-index: 1;
+    color: var(--bg-color);
+}
+.image-text-section h3 span span{
+    font-size: 6vw;
+    color: var(--dark-color);
+}
