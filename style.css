@@ -37,6 +37,7 @@ body{
     font-weight: 400;
     background-color: var(--bg-color);
     color: var(--dark-color);
+    overflow: hidden;
 }
 
 a{
@@ -63,6 +64,19 @@ h3{
     font-weight: 800;
     letter-spacing: -5px;
     line-height: 1;
+    overflow-wrap: anywhere;
+}
+
+@media(max-width: 1024px){
+    h3{
+        font-size: 44px;
+        letter-spacing: -3px;
+    }
+}
+
+.text-split span,
+.word-split span{
+    display: inline-block;
 }
 
 .overlay{
@@ -99,16 +113,32 @@ h3{
 .hero-parent h1{
     user-select: none;
 }
-.hero-parent h1 span{
-    display: inline-block;
+
+.hero-parent .img-div{
+    margin-top: -150px;
 }
 .hero-parent img{
-    margin-top: -150px;
     width: 100%;
     height: 100%;
     object-fit: cover;
     border-radius: 30px;
     border: 5px solid var(--dark-color);
+}
+
+@media(max-width: 1024px){
+    .hero-parent .img-div{
+        margin-top: -80px;
+        padding: 15px;
+    }
+}
+@media(max-width: 767px){
+    .hero-parent .img-div{
+        margin-top: -30px;
+        padding-inline: 10px;
+    }
+    .hero-parent .img-div img{
+        border-radius: 12px;
+    }
 }
 
 
@@ -151,12 +181,16 @@ h3{
 .our-story h2{
     text-align: center;
 }
+.our-story-content > h3{
+    width: 36%;
+}
 .our-story-content > h3:last-of-type{
     text-align: right;
+    margin-left: auto;
 }
 .our-story-content > img{
-    width: 170px;
-    height: 170px;
+    width: 10vw;
+    height: 10vw;
     border: 6px solid var(--dark-color);
     object-fit: cover;
     object-position: center;
@@ -184,15 +218,16 @@ h3{
 }
 .our-story-cards .card h3{
     color: var(--dark-color);
-    margin-top: 20px;
+    margin-top: 1.3vw;
 }
 .our-story-cards .card sup{
     font-size: 1.5vw;
     font-weight: 300;
 }
 .our-story-cards .card p{
-    margin-top: 10px;
+    margin-top: 0.8vw;
     color: var(--dark-color);
+    font-size: 1.4vw;
 }
 .our-story-cards .card:nth-child(even){
     margin-left: auto;
@@ -204,6 +239,50 @@ h3{
 .our-story-cards .card:first-of-type{
     margin-top: 0px;
 }
+@media(max-width: 1024px){
+    .our-story{
+        padding: 80px 15px;
+    }
+    .our-story-content > h3 {
+        width: 45%;
+    }
+    .our-story-cards .card h3 {
+        margin-top: 10px;
+    }
+    .our-story-cards .card sup {
+        font-size: 20px;
+    }
+    .our-story-content > img {
+        width: 120px;
+        height: 120px;
+    }
+    .our-story-cards .card:nth-child(even), .our-story-cards .card:nth-child(odd) {
+        margin-top: -220px;
+    }
+    .our-story-cards .card p{
+        font-size: 14px;
+        margin-top: 10px;
+    }
+}
+@media(max-width: 767px){
+    .our-story {
+        padding: 40px 15px;
+    }
+    .our-story-cards .card:nth-child(even), .our-story-cards .card:nth-child(odd) {
+        margin-top: 0px;
+    }
+    .our-story-cards .card {
+        width: 100%;
+        margin-top: 50px !important;
+    }
+    .our-story-cards .card:first-of-type {
+        margin-top: 0px !important;
+    }
+    .our-story-content > h3 {
+        width: 100%;
+        font-size: 36px;
+    }
+}
 
 .image-text-section{
     background-image: url(assets/media/youth-group-with-pop-inspired-background.jpg);
@@ -213,6 +292,7 @@ h3{
     position: relative;
     padding-block: 400px 50px;
     padding-inline: 50px;
+    overflow: hidden;
 }
 .image-text-section::after{
     content: "";
@@ -233,4 +313,13 @@ h3{
 .image-text-section h3 span span{
     font-size: 6vw;
     color: var(--dark-color);
+}
+@media(max-width: 767px){
+    .image-text-section{
+        padding-block: 100px 30px;
+        padding-inline: 15px;
+    }
+    .image-text-section h3{
+        font-size: 36px;
+    }
 }
